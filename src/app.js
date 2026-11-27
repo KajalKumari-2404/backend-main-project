@@ -27,5 +27,4 @@ app.use('/api/v1/job', jobRoutes)
 // Centralized Error Handler
 app.use(errorMiddleware);
 
-
 module.exports = app;
